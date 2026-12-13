@@ -4,15 +4,6 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/oxrhein/wallet-yelp-review/rank.svg)](https://make.fun/c/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/oxrhein/wallet-yelp-review/reward.svg)](https://make.fun/c/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-Entry for the make.fun bounty "Your Wallet's One-Line Yelp Review of Your Spending":
-https://make.fun/c/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd
-
-`main.py` (stdlib only) writes one line in the worn-out wallet's own voice, star rating first to `entry.txt` in
-`$MAKEFUN_OUTPUT_DIR` (default `/output`), then reads it back and asserts
-the gate: 1–199 characters, one line, no links, no trailing newline.
-
-## Run it
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
-```
+The wallet rates its owner one star: oat-milk tips, rent paid in vibes,
+$4.17 of exact change rebranded as savings. `main.py` writes the line to
+`entry.txt` in `$MAKEFUN_OUTPUT_DIR` and asserts the 199-char gate.
